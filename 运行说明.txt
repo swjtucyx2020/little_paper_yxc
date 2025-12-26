@@ -1,0 +1,77 @@
+===========================================
+MATLAB代码运行说明
+===========================================
+
+一、检查MATLAB是否安装
+-----------------------
+1. 在Windows命令提示符中运行：
+   matlab -version
+   
+   或者直接在MATLAB命令窗口中运行：
+   version
+
+2. 如果没有安装MATLAB，可以：
+   - 安装MATLAB（需要许可证）
+   - 或者使用免费的Octave（兼容MATLAB语法）
+     下载地址：https://www.gnu.org/software/octave/
+
+二、运行代码的步骤
+-------------------
+1. 打开MATLAB软件
+
+2. 切换到代码所在目录：
+   在MATLAB命令窗口中输入：
+   cd 'C:\Users\Administrator\OneDrive\文档\小论文\12_22'
+
+3. 先运行测试脚本检查环境：
+   test_matlab
+
+4. 如果测试通过，运行主程序：
+   main_reproduction
+
+三、常见问题
+-----------
+1. 错误：未定义函数或变量 'generate_branch_data'
+   解决：确保所有.m文件都在当前工作目录下
+   
+2. 错误：找不到文件
+   解决：检查文件路径是否正确，使用 cd 命令切换到正确目录
+
+3. 如果使用Octave：
+   - Octave基本兼容MATLAB语法
+   - 某些高级功能可能需要调整
+   - 图形界面可能略有不同
+
+四、使用Octave（免费替代方案）
+-------------------------------
+如果不想安装MATLAB，可以使用Octave：
+
+1. 下载安装Octave：
+   https://www.gnu.org/software/octave/download.html
+
+2. 安装后，打开Octave命令行
+
+3. 切换到代码目录：
+   cd 'C:\Users\Administrator\OneDrive\文档\小论文\12_22'
+
+4. 运行代码：
+   test_matlab
+   main_reproduction
+
+五、检查代码文件
+---------------
+确保以下文件都在同一目录下：
+- main_reproduction.m
+- generate_branch_data.m
+- generate_load_scenarios.m
+- generate_pv_scenarios.m
+- network_reconfiguration.m
+- reactive_power_control.m
+- power_flow_calculation.m
+- hosting_capacity_assessment.m
+- plot_results.m
+- test_matlab.m
+
+===========================================
+
+
